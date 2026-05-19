@@ -1,0 +1,37 @@
+# 운영 체제
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE & 에디터
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Node.js (선택사항)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Python (선택사항)
+__pycache__/
+*.pyc
+*.pyo
+venv/
+env/
+
+# 로컬 테스트 파일
+.env
+.env.local
+config.local.js
+
+# 빌드 산출물 (향후 사용 시)
+dist/
+build/
+
+# 로그 파일
+*.log
+npm-debug.log
